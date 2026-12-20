@@ -1,0 +1,5 @@
+rideable_type,weekend,trips,error_rate
+electric_bike,True,84456,0.4228355593445107
+classic_bike,True,79080,0.36609762266059687
+electric_bike,False,182034,0.3601579924629465
+classic_bike,False,153618,0.30903279563592806

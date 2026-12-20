@@ -1,0 +1,70 @@
+*{--mint:#00e5b0;--dim:#a5b4cb;--line:#223047}
+.stApp, .stApp button, .stApp p, .stApp input, .stApp h1,.stApp h2,.stApp h3{font-family:Inter,"Segoe UI",Arial,sans-serif}
+.stApp{background:radial-gradient(ellipse at 85% 0,#101a33,transparent 52%),#070b14;background-attachment:fixed}
+[data-testid=stHeader]{background:transparent;height:2.45rem}
+.stMainBlockContainer{padding:2.9rem 3.4% 4rem;max-width:1680px}
+[data-testid=stSidebar]{background:#0c1220;border-right:1px solid #1d2b42}
+[data-testid=stSidebarUserContent]{padding:0 1.1rem 2rem}
+[data-testid=stSidebarHeader]{height:2.5rem;padding:.5rem}
+[data-testid=stSidebar] [data-testid=stVerticalBlock]{gap:.38rem}
+.stApp h1{font-size:clamp(26px,2.5vw,38px);letter-spacing:-1.2px;padding:0 0 .25rem}
+.stApp h2{font-size:23px;letter-spacing:-.6px;padding:.6rem 0 .1rem}
+.stApp h3{font-size:17px;letter-spacing:-.25px;padding:0}
+.stApp [data-testid=stCaptionContainer] p,.sub{color:var(--dim);font-size:14px;line-height:1.55}
+.brand{display:flex;gap:11px;align-items:center;margin:0 0 18px}
+.brand img{width:43px}.brand b{font-size:22px;letter-spacing:-.7px}
+em.accent,.brand span{color:var(--mint);font-style:normal}
+.brand small{display:block;font-size:11.5px;color:var(--dim)}
+.kicker{font-size:11px;color:#87a0be;letter-spacing:1.6px;font-weight:700;margin:6px 0}
+.cap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.cap .place{font-size:13px;color:#b2bfd4}
+.stApp button[kind]{transition:.18s ease;border-radius:11px;min-height:41px}
+.stApp button[kind=primary]{color:#03231f;font-weight:700;box-shadow:0 4px 24px #00e5b016}
+.stApp button[kind=primary] p{font-weight:650}
+.stApp button[kind=secondary]{border-color:#304159;background:#111c2e}
+.stApp button[kind=secondary]:hover{border-color:var(--mint)}
+[data-testid=stSidebar] [class*=st-key-nav] button{background:transparent;border:1px solid transparent;color:#b7c5da;justify-content:flex-start;min-height:40px;padding:6px 12px;gap:12px;text-align:left}
+[data-testid=stSidebar] [class*=st-key-nav] button:before{content:"";width:19px;height:19px;background:currentColor;mask:var(--icon) center / contain no-repeat;flex-shrink:0}
+[data-testid=stSidebar] [class*=st-key-nav] button:hover{background:#142036;color:white}
+[data-testid=stSidebar] [class*=st-key-nav] button[kind=primary]{background:#09312f;color:#37f1c5;border-color:#145048;box-shadow:none}
+[data-testid=stSidebar] button p{font-size:14px}
+.status{border-top:1px solid var(--line);padding-top:12px;margin-top:15px;font-size:12px;color:var(--dim)}
+.status div{display:flex;justify-content:space-between;margin:7px 0;gap:6px}
+.status b{font-weight:500;color:#c5d4e9}
+.st-key-hero{background:var(--art) no-repeat right center / 56% auto,radial-gradient(ellipse at 75% 60%,#153655,transparent 52%),linear-gradient(115deg,#0e1f2b,#101b35 58%,#0f1730);border:1px solid #234052;border-radius:21px;padding:clamp(20px,2.3vw,38px);animation:enter .5s ease}
+.st-key-hero h1{font-size:clamp(36px,3.6vw,56px);line-height:1.15;letter-spacing:-2px}
+.hero-copy{max-width:47%;color:#b6c6db;font-size:15px;line-height:1.55}
+.hero-copy strong{display:block;font-size:clamp(16px,1.38vw,23px);letter-spacing:-.4px;color:#e0edff;margin:4px 0 8px}
+.st-key-hero button p{font-size:14px}
+[data-testid=stLayoutWrapper]:has(> [data-testid=stVerticalBlockBorderWrapper]){min-width:0}
+[data-testid=stVerticalBlockBorderWrapper], [data-testid=stVerticalBlock][style*="border: 1px"]{border-radius:18px}
+.panel,.stat{background:linear-gradient(120deg,#111c2e,#0e1626);border:1px solid var(--line);border-radius:17px;box-shadow:0 10px 35px #0001}
+.stats{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:12px;animation:enter .5s ease}
+.stat{padding:16px;transition:.2s}
+.stat:hover{transform:translateY(-2px);border-color:#3d5879}
+.stat .label{display:flex;align-items:center;gap:8px;color:#c4d1e5;font-size:13px;font-weight:500}
+.stat i{display:grid;place-items:center;color:var(--tone);background:color-mix(in srgb,var(--tone) 12%,transparent);padding:7px;border-radius:10px}
+.stat svg{width:18px;height:18px}
+.stat b{display:block;font-size:clamp(20px,1.75vw,30px);letter-spacing:-.8px;margin:8px 0 1px;overflow-wrap:anywhere}
+.stat small{color:#99acc6;font-size:12px}
+[class*=st-key-panel]{padding:18px 20px;background:#101827;border:1px solid var(--line);border-radius:18px}
+[class*=st-key-panel] [data-testid=stVerticalBlock]{gap:.7rem}
+.panel{padding:16px 20px;color:#c7d5ea;line-height:1.6}
+.panel strong{color:#58edca}
+@keyframes enter{from{opacity:.35;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(max-width:1380px){.stats.s6{grid-template-columns:repeat(3,1fr)}.stat{padding:12px 15px}.stat b{margin:3px 0}.stat i{padding:5px}}
+@media(max-width:1080px){.stats{grid-template-columns:repeat(2,1fr)}.st-key-hero{background-size:48% auto,cover,cover}.hero-copy{max-width:54%}}
+@media(max-width:760px){.stMainBlockContainer{padding:3.2rem 4% 3rem}.stats,.stats.s6{grid-template-columns:repeat(2,1fr);gap:8px}.hero-copy{max-width:100%}.st-key-hero{background-size:100% auto,cover,cover;background-position:center bottom;padding:20px 18px 39vw}.stat{padding:11px}.stat .label{font-size:12px}.stat small{font-size:11px}.cap .place{font-size:12px}[class*=st-key-panel]{padding:14px}}
+[data-testid=stSidebar] [class*=st-key-nav] button p{text-align:left;width:100%}
+[data-testid=stSidebar] [class*=st-key-nav] button div{justify-content:flex-start;text-align:left}
+.hero-copy{margin-bottom:15px;max-width:min(46%,440px)}
+.stats,.sub,.panel{margin-bottom:16px}
+.stApp [data-testid=stCaptionContainer],.stApp [data-testid=stCaptionContainer] p,.stApp .stCaption p,.stApp [data-testid=stMarkdownContainer] [data-testid=stCaptionContainer] p{color:#afbed4!important}
+.stApp h3{padding-bottom:9px}
+.stApp [data-testid=stSidebar] button p{line-height:1.35}
+@media(max-width:1080px){.hero-copy{max-width:52%}}
+@media(max-width:760px){.hero-copy{max-width:100%}}
+.stMainBlockContainer{padding-top:1.75rem}
+.cap{margin:7px 0 12px}
+@media(max-width:760px){.stMainBlockContainer{padding-top:3rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

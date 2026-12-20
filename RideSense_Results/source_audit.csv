@@ -1,0 +1,14 @@
+,dtype,unique,missing,missing_pct
+ride_id,object,1500000,0,0.0
+rideable_type,object,2,0,0.0
+started_at,object,1499761,0,0.0
+ended_at,object,1499608,0,0.0
+start_station_name,object,1530,285898,19.06
+start_station_id,string,1482,285898,19.06
+end_station_name,object,1542,291341,19.42
+end_station_id,string,1494,291341,19.42
+start_lat,float64,185362,0,0.0
+start_lng,float64,181141,0,0.0
+end_lat,float64,1636,2196,0.15
+end_lng,float64,1643,2196,0.15
+member_casual,object,2,0,0.0

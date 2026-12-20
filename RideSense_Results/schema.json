@@ -1,0 +1,43 @@
+{
+  "winner": "Forest",
+  "variant": "tuned",
+  "threshold": 0.5,
+  "raw_inputs": [
+    "minutes",
+    "hour",
+    "weekday",
+    "electric"
+  ],
+  "features": [
+    "minutes",
+    "hour",
+    "weekday",
+    "electric",
+    "weekend",
+    "sin_hour",
+    "cos_hour",
+    "log_minutes"
+  ],
+  "weekdays": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+  ],
+  "bikes": [
+    "Classic",
+    "Electric"
+  ],
+  "target": {
+    "casual": 0,
+    "member": 1
+  },
+  "seed": 42,
+  "training_rows": 998424,
+  "test_rows": 499188,
+  "data_source": "https://divvybikes.com/system-data",
+  "license_url": "https://divvybikes.com/data-license-agreement"
+}
