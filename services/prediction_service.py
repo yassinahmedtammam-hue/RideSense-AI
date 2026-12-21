@@ -1,6 +1,5 @@
 import os
 from time import perf_counter
-import joblib
 import numpy as np
 import pandas as pd
 import streamlit as st
@@ -16,6 +15,8 @@ PRESETS = {"Morning Commute": (12., 8, "Tuesday", "Classic"),
 
 @st.cache_resource(show_spinner="Opening fitted model…", max_entries=2)
 def _load(name, signature):
+    # Keep dashboards available while the model runtime initializes.
+    import joblib
     config = schema()
     if (config["winner"], config["variant"], config["target"]) != ("Forest", "tuned", {"member": 1, "casual": 0}):
         raise ValueError("Unexpected experiment schema. Restore the original export.")

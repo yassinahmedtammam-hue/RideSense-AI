@@ -13,14 +13,13 @@ def configure(prefix, trip):
 
 def trip_controls(prefix, default=None):
     state = st.session_state
-    if prefix + "minutes" not in state:
-        configure(prefix, default or PRESETS["Weekend Leisure Ride"])
+    duration, start, weekday, kind = default or PRESETS["Weekend Leisure Ride"]
     config = schema()
     a,b = st.columns(2)
-    bike = a.selectbox("Bike type", config["bikes"], key=prefix+"bike")
-    minutes = b.number_input("Duration (min)", min_value=0., max_value=1440., step=1., key=prefix+"minutes")
-    day = st.selectbox("Day of week", config["weekdays"], key=prefix+"day")
-    hour = st.slider("Starting hour", 0, 23, format="%02d:00", key=prefix+"hour")
+    bike = a.selectbox("Bike type", config["bikes"], index=config["bikes"].index(kind), key=prefix+"bike")
+    minutes = b.number_input("Duration (min)", min_value=0., max_value=1440., value=float(duration), step=1., key=prefix+"minutes")
+    day = st.selectbox("Day of week", config["weekdays"], index=config["weekdays"].index(weekday), key=prefix+"day")
+    hour = st.slider("Starting hour", 0, 23, value=start, format="%02d:00", key=prefix+"hour")
     return minutes, hour, day, bike
 
 

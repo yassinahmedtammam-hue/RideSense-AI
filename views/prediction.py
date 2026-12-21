@@ -89,7 +89,7 @@ def render():
         st.button("Reset Inputs",on_click=reset,width="stretch")
     with b, panel("output"):
         st.subheader("Prediction Results")
-        if run or compare or demo:
+        if valid and (run or compare or demo):
             with st.spinner("Scoring the completed trip…"):
                 models = [name] + ([NN if name==RF else RF] if compare else [])
                 state.last = (trip,[predict(trip,m) for m in models])
@@ -105,7 +105,7 @@ def render():
                 preview = make_features(trip_input(*trip)).iloc[0]
                 st.caption("The four inputs also generate these values before scoring.")
                 st.dataframe(preview.iloc[4:].rename("Engineered value").to_frame(),width="stretch")
-            st.caption("Inference runs locally. The threshold applies to uncalibrated Member scores.")
+            st.caption("Inference runs on the app server. The threshold applies to uncalibrated Member scores.")
             if st.button("Explore Demo",width="stretch"):
                 state.demo = True
                 st.rerun()
